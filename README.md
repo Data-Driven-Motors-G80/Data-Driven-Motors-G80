@@ -16,8 +16,9 @@ and an eval suite plus 45 offline tests run in CI. See `docs/WHAT-FAILED.md` for
 
 **[Poisoned Paperwork](https://github.com/Data-Driven-Motors-G80/poisoned-paperwork)** · PyTorch, vision-language models · team of 5, USC CSCI 566<br>
 Research on pixel-level attacks against document AI (receipts, resumes) and a training-free defense
-that recovers the true answer. My part: the Donut attack validation and audit scripts, run on USC's
-CARC cluster, plus the team's collected-receipt dataset and the final report.
+that recovers the true answer. My part: the Donut attack workstream, including the baseline and targeted-attack
+pipeline (~2,170 lines with tests and checkpoint/resume), CARC/Slurm validation tooling, the full Donut
+evaluation on CORD and SROIE, and 12 of the team's 114 collected receipts.
 
 **[Wee Woo Run](https://github.com/Data-Driven-Motors-G80/TheOutlaws)** · Unity, C# · team of 5, USC CSCI 526<br>
 A Day/Night-switching driving game with six levels. My part: the Mountain level's police-drone
